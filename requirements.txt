@@ -1,0 +1,3 @@
+# The game from source, and its tests. Exact versions tested on Windows 11 with Python 3.14.11 (64-bit).
+pygame-ce==2.5.8
+pytest==9.2.0

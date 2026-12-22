@@ -1,0 +1,53 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+.pytest_cache/
+.DS_Store
+.claude/settings.local.json
+
+# local sound settings (volume sliders, mute)
+client_settings.json
+
+# Windows build output (build.bat)
+build/
+dist/
+logs/
+
+# rotated logs (client.log.1 ... .3, host.log.1)
+*.log.*
+
+# secrets and local environment settings (an example file may be committed)
+.env
+.env.*
+!.env.example
+
+# executables and archives in the project root (the build goes to dist/)
+/*.exe
+/*.zip
+
+# PyInstaller spec files (build.bat writes them to build/)
+*.spec
+
+# other virtual environments
+venv/
+env/
+
+# editors and IDEs
+.vscode/
+.idea/
+
+# Windows folder files
+Thumbs.db
+desktop.ini
+
+# personal Claude Code settings and notes
+.claude/settings.json
+CLAUDE.local.md
+
+# test coverage, type-checker and linter caches, packaging metadata
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/

@@ -1,0 +1,45 @@
+ESCAPE THE HUNTER - Windows version
+====================================
+
+One file: EscapeTheHunter.exe. No Python needed, nothing to install.
+Everyone must be on the SAME Wi-Fi. Nobody types an IP address.
+
+1. Double-click EscapeTheHunter.exe, click Play and enter your name.
+
+2. ONE player clicks "Create Room".
+   - The game runs the room itself and shows its code big in the lobby, e.g. "Room code: 482".
+   - The first time, the game tries to add Windows Firewall rules for itself. If it can't (that needs
+     administrator rights), it shows a message: if Windows asks whether the game may use the
+     network, click "Allow access" and tick "Private networks".
+   - Keep your game open: if the room's creator leaves, the room closes for everyone.
+
+3. Everyone else clicks "Join Room", types the 3-digit code and clicks Join.
+
+4. In the room lobby, everyone presses R (ready) and the creator presses Enter (Start).
+
+Survivors: walking into furniture, the stairs or the junk on the floor makes a thud that a Hunter
+within 30 tiles on your floor hears, and it shows as a red dot on his radar. Hold Shift to sneak:
+the thud then only carries 6 tiles. Your footsteps leave no marks (only the Hunter's Q Sense finds them).
+
+Window: drag the edges or click maximize to resize it; press F11 (or Alt+Enter) for fullscreen
+and again to go back. The game keeps its shape with black bars, and remembers fullscreen.
+
+The game remembers your name, sound/video settings and fullscreen in
+   %LOCALAPPDATA%\EscapeTheHunter\client_settings.json
+and writes its log to
+   %LOCALAPPDATA%\EscapeTheHunter\logs\client.log
+(paste %LOCALAPPDATA%\EscapeTheHunter into the Explorer address bar to open the folder).
+If that folder can't be used, the game uses the folder with EscapeTheHunter.exe, or else
+%TEMP%\EscapeTheHunter instead. If an older version kept client_settings.json next to the .exe,
+your settings are copied from there once, the first time you start this version.
+
+"No room with code 482 on this Wi-Fi."
+   - Check the code in the creator's lobby and that the creator's game is still open.
+   - A room can't be joined while its round is running: wait for the round to end.
+
+"Couldn't reach any room."
+   - Make sure every PC is on the same Wi-Fi (not a guest network, not mobile data).
+   - On BOTH laptops, allow EscapeTheHunter.exe through Windows Firewall for Private networks:
+     it uses TCP port 5555 for the game and UDP port 5557 to find rooms.
+   - Set the Wi-Fi to Private, not Public (Settings > Network & internet > Wi-Fi > your network).
+   - Some school / public networks stop devices from seeing each other.
